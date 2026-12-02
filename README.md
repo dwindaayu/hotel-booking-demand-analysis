@@ -72,11 +72,7 @@ cancellation status, and pricing information.
 - Distribution channel analysis
 - Geographic market analysis
 
-### 5. Sensitivity Analysis
-- Impact of duplicate record removal
-- Robustness of key analytical findings
-
-### 6. Business Insights and Recommendations
+### 5. Business Insights and Recommendations
 
 ## Key Performance Indicators
 
