@@ -162,3 +162,20 @@ to sensitivity testing and business recommendations.
 The findings provide insights that can support hotel
 reservation management, pricing strategies, customer
 retention, and operational planning.
+
+## Project Files
+
+- **[Jupyter Notebook](Hotel_Booking_Demand.ipynb)** — Complete Python analysis covering data validation, cleaning, feature engineering, exploratory data analysis, and sensitivity analysis.
+- **[Cleaned Dataset](hotel_bookings.csv)** — Processed dataset after data cleaning and feature engineering.
+- **[Project Presentation](Hotel_Booking_Demand_Presentation.pdf)** — Full project documentation, visualizations, key findings, business interpretations, and recommendations.
+
+## Data Source
+**Source:** (https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand/data)
+
+## Author
+
+**Dwinda Ayu Prihantini**  
+Data Analytics Portfolio Project  
+**GitHub:** [@dwindaayu](https://github.com/dwindaayu)
+
+This project was developed for portfolio and educational purposes to demonstrate SQL-based data preparation, business intelligence reporting, and data-driven decision-making.
