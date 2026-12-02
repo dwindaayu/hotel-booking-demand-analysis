@@ -174,4 +174,4 @@ retention, and operational planning.
 Data Analytics Portfolio Project  
 **GitHub:** [@dwindaayu](https://github.com/dwindaayu)
 
-This project was developed for portfolio and educational purposes to demonstrate SQL-based data preparation, business intelligence reporting, and data-driven decision-making.
+This project was developed for portfolio and educational purposes to demonstrate data preparation, business intelligence reporting, and data-driven decision-making.
