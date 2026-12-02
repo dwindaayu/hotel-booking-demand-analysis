@@ -153,18 +153,6 @@ loyalty programs.
 Develop promotional strategies based on customer
 preferences, stay duration, and geographic markets.
 
-## Analytical Limitations
-
-- The absence of a unique booking identifier creates
-  uncertainty in duplicate handling.
-- Exact performance metrics are sensitive to
-  duplicate removal.
-- Observed relationships do not establish causation.
-- Historical booking patterns may not reflect
-  current market conditions.
-- Certain reservation characteristics may introduce
-  data leakage if used for predictive modeling.
-
 ## Conclusion
 
 This project demonstrates an end-to-end data analysis
